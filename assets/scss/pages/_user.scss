@@ -6,7 +6,12 @@
     padding-top: 80px;
     padding-bottom: 80px;
 }
-
+@media (max-width:768px){
+    .section-padding {
+        padding-top: 48px;
+        padding-bottom: 48px;        
+    }    
+}
 .rounded-panel {
     background-color: #FCFCFD;
     border-radius: 24px;
@@ -25,4 +30,8 @@
     width: 300px;
 }
 
-
+@media (max-width:768px){
+    .side-width{
+        width: 100%;
+    }
+}

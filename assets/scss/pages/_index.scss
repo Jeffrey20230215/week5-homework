@@ -1,3 +1,104 @@
 .index-title {
   font-size: 100px;
 }
+.banner-container {
+  max-width: 815px;
+  margin: 0 auto;
+}
+.bg-banner {
+  background-image: url("https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week6/index/gradient-ball.png?raw=true");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 800px 800px;  
+}
+
+.bg-circle {
+  background-image: url("https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week6/index/gradient-ball.png?raw=true");
+  background-position: 1240px 140px;
+  background-repeat: no-repeat;
+  background-size: 800px 800px;  
+}
+
+.corner {
+  border-radius: 12px 0 12px 0;
+}
+
+.corner2 {
+  border-radius: 0 12px 0 0;
+}
+
+.qaback {
+  background-image: url("https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week6/index/bg-grid.png?raw=true");
+  background-position: cover;
+  background-repeat: repeat;
+  background-size: auto;
+}
+
+/* 折角樣式 */
+.horn {
+  position: relative;
+}
+.horn:after {
+  content:'';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0 0 40px 40px;
+  border-color: transparent transparent #fcfcfd transparent;
+}
+
+.accordion {
+  --bs-accordion-active-bg: #{$white};
+  --bs-accordion-active-color: #{$natural-50};
+  --bs-accordion-btn-focus-box-shadow: none;
+  --bs-accordion-border-color: #{$white};
+}
+
+.accordion-button::after {
+  background-image: url("../assets/images/chevron-left.svg");
+}
+
+@media (max-width: 768px) {
+  .story-title {
+    font-size: 32px;
+  }
+  .headcareer {
+    width: 48px;
+  }
+}
+
+@media (min-width: 768px) {
+  .story-title2 {
+    font-size: 32px !important;
+  }
+}
+
+
+// 練習區
+.bgcarosel {
+  width: 856px;
+  height: 567px;
+  background: url("../assets/images/筆1.jpg");
+  background-size: auto;
+}
+
+.bgcarosel2 {
+  width: 856px;
+  height: 567px;
+  background: url("../assets/images/人2.jpg");
+  background-size: auto;
+}
+
+.bgcarosel3 {
+  width: 856px;
+  height: 567px;
+  background: url("../assets/images/圖3.jpg");
+  background-size: auto;
+}
+
+.bgbrown200{
+  background-color: #F3EEE8 ;
+}
